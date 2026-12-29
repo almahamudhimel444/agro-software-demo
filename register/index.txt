@@ -25,4 +25,4 @@ e:"$9:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 19:I[27201,["$2","$3"],"IconMark"]
 11:null
-17:[["$","title","0",{"children":"AutoNovaQ Agro"}],["$","meta","1",{"name":"description","content":"AutoNovaQ Agro — farm management SaaS for Bangladesh: crops, poultry, fish, livestock, stock, accounts, tasks and reports in Bangla and English."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L19","3",{}]]
+17:[["$","title","0",{"children":"Agro Soft"}],["$","meta","1",{"name":"description","content":"Agro Soft — farm management SaaS for Bangladesh: crops, poultry, fish, livestock, stock, accounts, tasks and reports in Bangla and English."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L19","3",{}]]
